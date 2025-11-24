@@ -1,0 +1,137 @@
+:root {
+    --leaf-navy: #0f172a;
+    --leaf-mint: #b5eadf;
+    --leaf-sand: #f8f5f2;
+}
+
+body {
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #f5f6f8;
+    color: #1f2933;
+}
+
+.letterspace-2 {
+    letter-spacing: 0.2em;
+}
+
+.hero-section {
+    background: radial-gradient(circle at top left, rgba(14,165,233,.4), rgba(15,23,42,.95)),
+                linear-gradient(110deg, #0f172a 0%, #111827 60%, #1e293b 100%);
+    padding: 5rem 0;
+    border-bottom-left-radius: 48px;
+    border-bottom-right-radius: 48px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='400' height='400' viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='rgba(255,255,255,0.05)' stroke-width='1'%3E%3Cpath d='M0 50h400M0 100h400M0 150h400M0 200h400M0 250h400M0 300h400M0 350h400'/%3E%3Cpath d='M50 0v400M100 0v400M150 0v400M200 0v400M250 0v400M300 0v400M350 0v400'/%3E%3C/g%3E%3C/svg%3E") center/cover;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.glow-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 36px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.25);
+    position: relative;
+    z-index: 2;
+}
+
+.hero-book-cover {
+    width: 110px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #fff;
+}
+
+.filter-card,
+.cta-card,
+.stat-card {
+    border-radius: 24px;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.filter-link {
+    display: block;
+    padding: 0.75rem 1rem;
+    text-decoration: none;
+    border-radius: 12px;
+    margin-bottom: 0.35rem;
+    color: #475569;
+    transition: all 0.2s ease;
+    font-weight: 500;
+}
+
+.filter-link:hover,
+.filter-link.active {
+    background: rgba(37, 99, 235, 0.08);
+    color: #0f172a;
+}
+
+.book-card {
+    background: #fff;
+    border-radius: 28px;
+    box-shadow: 0 18px 35px rgba(15, 23, 42, 0.08);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+}
+
+.book-cover {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+}
+
+.book-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.book-description {
+    color: #475569;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.empty-state {
+    border-radius: 28px;
+}
+
+.cta-card {
+    border: 1px dashed rgba(15, 23, 42, 0.2);
+}
+
+.stat-card {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.stat-card h2 {
+    color: #0f172a;
+}
+
+.book-card .btn {
+    border-radius: 999px;
+}
+
+@media (max-width: 992px) {
+    .hero-section {
+        border-radius: 0 0 32px 32px;
+    }
+    .glow-card {
+        margin-top: 2rem;
+    }
+}
